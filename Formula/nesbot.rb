@@ -13,7 +13,6 @@ class Nesbot < Formula
   url "https://github.com/NesloTechnologies/homebrew-nesbot/releases/download/v1.75.0/nesbot-1.75.0-darwin-arm64.tar.gz"
   sha256 "978367159ff0fcaa457c37c9ec3a5a40d53f36fa67e62f952a1f9791ac92c187"
   version "1.75.0"
-  license "MIT"
 
   def install
     libexec.install Dir["*"]
