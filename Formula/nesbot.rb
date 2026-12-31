@@ -10,9 +10,9 @@
 class Nesbot < Formula
   desc "Deterministic, policy-driven engineering automation CLI"
   homepage "https://github.com/NesloTechnologies/nesbot"
-  url "https://github.com/NesloTechnologies/homebrew-nesbot/releases/download/v1.80.0/nesbot-1.80.0-darwin-arm64.tar.gz"
-  sha256 "fec3c7cf6c09bd6330824171a71652fd9c87abb667d8797c14c804f2c711e67f"
-  version "1.80.0"
+  url "https://github.com/NesloTechnologies/homebrew-nesbot/releases/download/v1.81.0/nesbot-1.81.0-darwin-arm64.tar.gz"
+  sha256 "4a0da711c5741a5b25a773b76d7cee9983857e4ae9367f9b171d8aed5d40124e"
+  version "1.81.0"
 
   def install
     libexec.install Dir["*"]
